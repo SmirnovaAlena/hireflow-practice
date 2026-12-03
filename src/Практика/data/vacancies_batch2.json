@@ -1,0 +1,2946 @@
+[
+  {
+    "vacancy_id": 1200,
+    "employer_id": 32,
+    "title": "HR Business Partner",
+    "category": "HR",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 100000,
+      "max": 140000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2024-10-04",
+    "closed_at": "2025-01-26"
+  },
+  {
+    "vacancy_id": 1244,
+    "employer_id": 50,
+    "title": "Слесарь-сборщик",
+    "category": "Производство",
+    "region": "Москва",
+    "salary": {
+      "min": 120000,
+      "max": 180000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2025-10-10",
+    "closed_at": "2025-12-21"
+  },
+  {
+    "vacancy_id": 1261,
+    "employer_id": 30,
+    "title": "Оператор станков с ЧПУ",
+    "category": "Производство",
+    "region": "Москва",
+    "salary": {
+      "min": 80000,
+      "max": 120000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2024-11-02",
+    "closed_at": "2024-12-26"
+  },
+  {
+    "vacancy_id": 1307,
+    "employer_id": 14,
+    "title": "Инженер по тестированию",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 125000,
+      "max": 185000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2025-01-20",
+    "closed_at": "2025-02-23"
+  },
+  {
+    "vacancy_id": 1321,
+    "employer_id": 57,
+    "title": "DevOps-инженер",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 220000,
+      "max": 290000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-08-07",
+    "closed_at": "2026-09-18"
+  },
+  {
+    "vacancy_id": 1322,
+    "employer_id": 57,
+    "title": "Специалист технической поддержки",
+    "category": "Поддержка",
+    "region": "Москва",
+    "salary": {
+      "min": 55000,
+      "max": 70000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-08-14",
+    "closed_at": "2026-08-31"
+  },
+  {
+    "vacancy_id": 1323,
+    "employer_id": 16,
+    "title": "Аналитик данных",
+    "category": "Разработка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 170000,
+      "max": 270000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-04-15",
+    "closed_at": "2026-06-30"
+  },
+  {
+    "vacancy_id": 1324,
+    "employer_id": 32,
+    "title": "Торговый представитель",
+    "category": "Продажи",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 70000,
+      "max": 100000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "archived",
+    "published_at": "2026-02-21",
+    "closed_at": "2026-03-24"
+  },
+  {
+    "vacancy_id": 1325,
+    "employer_id": 26,
+    "title": "Android-разработчик",
+    "category": "Разработка",
+    "region": "Казань",
+    "salary": {
+      "min": 160000,
+      "max": 225000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "archived",
+    "published_at": "2026-07-24",
+    "closed_at": "2026-08-30"
+  },
+  {
+    "vacancy_id": 1326,
+    "employer_id": 55,
+    "title": "Менеджер по продажам",
+    "category": "Продажи",
+    "region": "Нижний Новгород",
+    "salary": {
+      "min": 80000,
+      "max": 115000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-02-11",
+    "closed_at": "2026-03-17"
+  },
+  {
+    "vacancy_id": 1327,
+    "employer_id": 52,
+    "title": "Слесарь-сборщик",
+    "category": "Производство",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 90000,
+      "max": 130000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-06-04",
+    "closed_at": "2026-07-03"
+  },
+  {
+    "vacancy_id": 1328,
+    "employer_id": 25,
+    "title": "Специалист поддержки L2",
+    "category": "Поддержка",
+    "region": "Самара",
+    "salary": {
+      "min": 90000,
+      "max": 120000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-06-22",
+    "closed_at": "2026-07-19"
+  },
+  {
+    "vacancy_id": 1329,
+    "employer_id": 51,
+    "title": "1С-разработчик",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 215000,
+      "max": 335000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-05-22",
+    "closed_at": "2026-08-16"
+  },
+  {
+    "vacancy_id": 1330,
+    "employer_id": 36,
+    "title": "Инженер данных",
+    "category": "Разработка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 135000,
+      "max": 185000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-08-08",
+    "closed_at": "2026-09-12"
+  },
+  {
+    "vacancy_id": 1331,
+    "employer_id": 12,
+    "title": "Контент-менеджер",
+    "category": "Маркетинг",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 90000,
+      "max": 145000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-10-02",
+    "closed_at": "2026-10-18"
+  },
+  {
+    "vacancy_id": 1332,
+    "employer_id": 3,
+    "title": "Рекрутер",
+    "category": "HR",
+    "region": "Москва",
+    "salary": {
+      "min": 70000,
+      "max": 115000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-06-09",
+    "closed_at": "2026-06-20"
+  },
+  {
+    "vacancy_id": 1333,
+    "employer_id": 26,
+    "title": "Android-разработчик",
+    "category": "Разработка",
+    "region": "Казань",
+    "salary": {
+      "min": 180000,
+      "max": 300000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "archived",
+    "published_at": "2026-08-06",
+    "closed_at": "2026-09-20"
+  },
+  {
+    "vacancy_id": 1334,
+    "employer_id": 11,
+    "title": "Frontend-разработчик",
+    "category": "Разработка",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 190000,
+      "max": 245000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "archived",
+    "published_at": "2026-08-17",
+    "closed_at": "2026-10-06"
+  },
+  {
+    "vacancy_id": 1335,
+    "employer_id": 1,
+    "title": "Оператор call-центра (продажи)",
+    "category": "Продажи",
+    "region": "Москва",
+    "salary": {
+      "min": 125000,
+      "max": 185000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-03-01",
+    "closed_at": "2026-03-12"
+  },
+  {
+    "vacancy_id": 1336,
+    "employer_id": 27,
+    "title": "Кладовщик",
+    "category": "Логистика",
+    "region": "Краснодар",
+    "salary": {
+      "min": 95000,
+      "max": 155000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-07-18",
+    "closed_at": "2026-08-15"
+  },
+  {
+    "vacancy_id": 1337,
+    "employer_id": 4,
+    "title": "Специалист технической поддержки",
+    "category": "Поддержка",
+    "region": "Москва",
+    "salary": {
+      "min": 70000,
+      "max": 95000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-08-27",
+    "closed_at": "2026-09-22"
+  },
+  {
+    "vacancy_id": 1338,
+    "employer_id": 22,
+    "title": "Начальник смены",
+    "category": "Производство",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 90000,
+      "max": 140000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "archived",
+    "published_at": "2026-01-12",
+    "closed_at": "2026-02-15"
+  },
+  {
+    "vacancy_id": 1339,
+    "employer_id": 9,
+    "title": "Инженер по тестированию",
+    "category": "Разработка",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 125000,
+      "max": 170000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-02-27",
+    "closed_at": "2026-03-20"
+  },
+  {
+    "vacancy_id": 1340,
+    "employer_id": 38,
+    "title": "Рекрутер",
+    "category": "HR",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 95000,
+      "max": 150000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "open",
+    "published_at": "2026-10-02",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1341,
+    "employer_id": 36,
+    "title": "Специалист по кадровому делопроизводству",
+    "category": "HR",
+    "region": "Краснодар",
+    "salary": {
+      "min": 60000,
+      "max": 95000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "open",
+    "published_at": "2026-10-08",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1342,
+    "employer_id": 1,
+    "title": "SMM-менеджер",
+    "category": "Маркетинг",
+    "region": "Москва",
+    "salary": {
+      "min": 90000,
+      "max": 150000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "archived",
+    "published_at": "2026-04-10",
+    "closed_at": "2026-05-19"
+  },
+  {
+    "vacancy_id": 1343,
+    "employer_id": 38,
+    "title": "Backend-разработчик (Python)",
+    "category": "Разработка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 220000,
+      "max": 335000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-07-15",
+    "closed_at": "2026-09-11"
+  },
+  {
+    "vacancy_id": 1344,
+    "employer_id": 44,
+    "title": "Менеджер по продажам",
+    "category": "Продажи",
+    "region": "Москва",
+    "salary": {
+      "min": 90000,
+      "max": 140000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-05-06",
+    "closed_at": "2026-05-21"
+  },
+  {
+    "vacancy_id": 1345,
+    "employer_id": 14,
+    "title": "Инженер по качеству",
+    "category": "Производство",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 60000,
+      "max": 100000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "open",
+    "published_at": "2026-09-25",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1346,
+    "employer_id": 9,
+    "title": "Frontend-разработчик",
+    "category": "Разработка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 205000,
+      "max": 305000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-04-23",
+    "closed_at": "2026-05-20"
+  },
+  {
+    "vacancy_id": 1347,
+    "employer_id": 15,
+    "title": "Торговый представитель",
+    "category": "Продажи",
+    "region": "Казань",
+    "salary": {
+      "min": 65000,
+      "max": 110000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-07-13",
+    "closed_at": "2026-08-06"
+  },
+  {
+    "vacancy_id": 1348,
+    "employer_id": 51,
+    "title": "Оператор call-центра (продажи)",
+    "category": "Продажи",
+    "region": "Москва",
+    "salary": {
+      "min": 105000,
+      "max": 175000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-06-18",
+    "closed_at": "2026-07-04"
+  },
+  {
+    "vacancy_id": 1349,
+    "employer_id": 59,
+    "title": "Специалист технической поддержки",
+    "category": "Поддержка",
+    "region": "Краснодар",
+    "salary": {
+      "min": 55000,
+      "max": 95000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "archived",
+    "published_at": "2026-09-09",
+    "closed_at": "2026-09-27"
+  },
+  {
+    "vacancy_id": 1350,
+    "employer_id": 22,
+    "title": "Frontend-разработчик",
+    "category": "Разработка",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 195000,
+      "max": 320000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-03-12",
+    "closed_at": "2026-04-28"
+  },
+  {
+    "vacancy_id": 1351,
+    "employer_id": 49,
+    "title": "Менеджер по ВЭД",
+    "category": "Логистика",
+    "region": "Москва",
+    "salary": {
+      "min": 80000,
+      "max": 110000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-05-13",
+    "closed_at": "2026-06-13"
+  },
+  {
+    "vacancy_id": 1352,
+    "employer_id": 19,
+    "title": "Team Lead разработки",
+    "category": "Разработка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 195000,
+      "max": 330000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-05-24",
+    "closed_at": "2026-07-03"
+  },
+  {
+    "vacancy_id": 1353,
+    "employer_id": 4,
+    "title": "Маркетолог",
+    "category": "Маркетинг",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 100000,
+      "max": 160000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-09-04",
+    "closed_at": "2026-10-06"
+  },
+  {
+    "vacancy_id": 1354,
+    "employer_id": 20,
+    "title": "Маркетолог",
+    "category": "Маркетинг",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 130000,
+      "max": 215000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-06-01",
+    "closed_at": "2026-07-01"
+  },
+  {
+    "vacancy_id": 1355,
+    "employer_id": 17,
+    "title": "Android-разработчик",
+    "category": "Разработка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 175000,
+      "max": 295000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-08-19",
+    "closed_at": "2026-09-15"
+  },
+  {
+    "vacancy_id": 1356,
+    "employer_id": 29,
+    "title": "Инженер данных",
+    "category": "Разработка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 140000,
+      "max": 205000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-02-04",
+    "closed_at": "2026-05-31"
+  },
+  {
+    "vacancy_id": 1357,
+    "employer_id": 27,
+    "title": "Менеджер по продажам B2B",
+    "category": "Продажи",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 70000,
+      "max": 115000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-08-09",
+    "closed_at": "2026-10-19"
+  },
+  {
+    "vacancy_id": 1358,
+    "employer_id": 34,
+    "title": "Специалист технической поддержки",
+    "category": "Поддержка",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 65000,
+      "max": 100000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-04-01",
+    "closed_at": "2026-04-12"
+  },
+  {
+    "vacancy_id": 1359,
+    "employer_id": 34,
+    "title": "Backend-разработчик (Python)",
+    "category": "Разработка",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 135000,
+      "max": 180000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-08-03",
+    "closed_at": "2026-08-21"
+  },
+  {
+    "vacancy_id": 1360,
+    "employer_id": 48,
+    "title": "Оператор чата поддержки",
+    "category": "Поддержка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 65000,
+      "max": 105000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-09-14",
+    "closed_at": "2026-10-05"
+  },
+  {
+    "vacancy_id": 1361,
+    "employer_id": 46,
+    "title": "Инженер по тестированию",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 200000,
+      "max": 275000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-04-03",
+    "closed_at": "2026-05-13"
+  },
+  {
+    "vacancy_id": 1362,
+    "employer_id": 12,
+    "title": "Старший специалист поддержки",
+    "category": "Поддержка",
+    "region": "Москва",
+    "salary": {
+      "min": 50000,
+      "max": 80000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-08-26",
+    "closed_at": "2026-10-02"
+  },
+  {
+    "vacancy_id": 1363,
+    "employer_id": 50,
+    "title": "Backend-разработчик (Python)",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 180000,
+      "max": 270000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-02-28",
+    "closed_at": "2026-03-17"
+  },
+  {
+    "vacancy_id": 1364,
+    "employer_id": 54,
+    "title": "Инженер-технолог",
+    "category": "Производство",
+    "region": "Москва",
+    "salary": {
+      "min": 95000,
+      "max": 130000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-04-02",
+    "closed_at": "2026-05-23"
+  },
+  {
+    "vacancy_id": 1365,
+    "employer_id": 56,
+    "title": "Маркетолог",
+    "category": "Маркетинг",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 105000,
+      "max": 175000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-01-10",
+    "closed_at": "2026-02-04"
+  },
+  {
+    "vacancy_id": 1366,
+    "employer_id": 12,
+    "title": "Java-разработчик",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 165000,
+      "max": 225000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-05-24",
+    "closed_at": "2026-07-03"
+  },
+  {
+    "vacancy_id": 1367,
+    "employer_id": 28,
+    "title": "Специалист поддержки L2",
+    "category": "Поддержка",
+    "region": "Краснодар",
+    "salary": {
+      "min": 45000,
+      "max": 60000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-01-17",
+    "closed_at": "2026-02-25"
+  },
+  {
+    "vacancy_id": 1368,
+    "employer_id": 36,
+    "title": "Руководитель склада",
+    "category": "Логистика",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 90000,
+      "max": 120000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-04-26",
+    "closed_at": "2026-05-04"
+  },
+  {
+    "vacancy_id": 1369,
+    "employer_id": 37,
+    "title": "Android-разработчик",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 160000,
+      "max": 225000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-01-25",
+    "closed_at": "2026-02-17"
+  },
+  {
+    "vacancy_id": 1370,
+    "employer_id": 42,
+    "title": "Менеджер по продажам B2B",
+    "category": "Продажи",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 70000,
+      "max": 115000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-06-05",
+    "closed_at": "2026-06-27"
+  },
+  {
+    "vacancy_id": 1371,
+    "employer_id": 47,
+    "title": "Backend-разработчик (Python)",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 205000,
+      "max": 295000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-01-02",
+    "closed_at": "2026-02-11"
+  },
+  {
+    "vacancy_id": 1372,
+    "employer_id": 43,
+    "title": "SMM-менеджер",
+    "category": "Маркетинг",
+    "region": "Москва",
+    "salary": {
+      "min": 145000,
+      "max": 235000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "open",
+    "published_at": "2026-01-24",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1373,
+    "employer_id": 13,
+    "title": "Аналитик данных",
+    "category": "Разработка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 135000,
+      "max": 225000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "archived",
+    "published_at": "2026-05-06",
+    "closed_at": "2026-06-15"
+  },
+  {
+    "vacancy_id": 1374,
+    "employer_id": 8,
+    "title": "Инженер по качеству",
+    "category": "Производство",
+    "region": "Казань",
+    "salary": {
+      "min": 120000,
+      "max": 165000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-01-18",
+    "closed_at": "2026-02-12"
+  },
+  {
+    "vacancy_id": 1375,
+    "employer_id": 40,
+    "title": "Оператор чата поддержки",
+    "category": "Поддержка",
+    "region": "Екатеринбург",
+    "salary": {
+      "min": 80000,
+      "max": 105000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-03-25",
+    "closed_at": "2026-04-09"
+  },
+  {
+    "vacancy_id": 1376,
+    "employer_id": 23,
+    "title": "Маркетолог",
+    "category": "Маркетинг",
+    "region": "Краснодар",
+    "salary": {
+      "min": 130000,
+      "max": 220000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "archived",
+    "published_at": "2026-04-29",
+    "closed_at": "2026-07-12"
+  },
+  {
+    "vacancy_id": 1377,
+    "employer_id": 39,
+    "title": "Руководитель отдела продаж",
+    "category": "Продажи",
+    "region": "Москва",
+    "salary": {
+      "min": 125000,
+      "max": 190000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-03-10",
+    "closed_at": "2026-03-27"
+  },
+  {
+    "vacancy_id": 1378,
+    "employer_id": 5,
+    "title": "Менеджер по продажам",
+    "category": "Продажи",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 100000,
+      "max": 165000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "archived",
+    "published_at": "2026-02-17",
+    "closed_at": "2026-03-31"
+  },
+  {
+    "vacancy_id": 1379,
+    "employer_id": 29,
+    "title": "Team Lead разработки",
+    "category": "Разработка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 145000,
+      "max": 215000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "archived",
+    "published_at": "2026-04-29",
+    "closed_at": "2026-06-23"
+  },
+  {
+    "vacancy_id": 1380,
+    "employer_id": 33,
+    "title": "Руководитель склада",
+    "category": "Логистика",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 75000,
+      "max": 125000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-03-14",
+    "closed_at": "2026-04-01"
+  },
+  {
+    "vacancy_id": 1381,
+    "employer_id": 57,
+    "title": "Логист",
+    "category": "Логистика",
+    "region": "Москва",
+    "salary": {
+      "min": 65000,
+      "max": 105000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-05-19",
+    "closed_at": "2026-05-31"
+  },
+  {
+    "vacancy_id": 1382,
+    "employer_id": 47,
+    "title": "Менеджер по работе с ключевыми клиентами",
+    "category": "Продажи",
+    "region": "Москва",
+    "salary": {
+      "min": 105000,
+      "max": 145000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-01-26",
+    "closed_at": "2026-02-21"
+  },
+  {
+    "vacancy_id": 1383,
+    "employer_id": 9,
+    "title": "Кладовщик",
+    "category": "Логистика",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 95000,
+      "max": 155000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-03-20",
+    "closed_at": "2026-04-30"
+  },
+  {
+    "vacancy_id": 1384,
+    "employer_id": 60,
+    "title": "Менеджер по продажам B2B",
+    "category": "Продажи",
+    "region": "Нижний Новгород",
+    "salary": {
+      "min": 70000,
+      "max": 95000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-01-04",
+    "closed_at": "2026-01-22"
+  },
+  {
+    "vacancy_id": 1385,
+    "employer_id": 14,
+    "title": "Контент-менеджер",
+    "category": "Маркетинг",
+    "region": "Казань",
+    "salary": {
+      "min": 115000,
+      "max": 195000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-08-09",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "vacancy_id": 1386,
+    "employer_id": 19,
+    "title": "Бренд-менеджер",
+    "category": "Маркетинг",
+    "region": "Москва",
+    "salary": {
+      "min": -140000,
+      "max": 195000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "open",
+    "published_at": "2026-09-15",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1387,
+    "employer_id": 35,
+    "title": "IT-рекрутер",
+    "category": "HR",
+    "region": "Нижний Новгород",
+    "salary": {
+      "min": -115000,
+      "max": 180000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-09-02",
+    "closed_at": "2026-09-15"
+  },
+  {
+    "vacancy_id": 1388,
+    "employer_id": 60,
+    "title": "Менеджер по работе с ключевыми клиентами",
+    "category": "Продажи",
+    "region": "Нижний Новгород",
+    "salary": {
+      "min": 115000,
+      "max": 190000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-07-11",
+    "closed_at": "2026-07-22"
+  },
+  {
+    "vacancy_id": 1389,
+    "employer_id": 7,
+    "title": "DevOps-инженер",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 155000,
+      "max": 250000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-07-27",
+    "closed_at": "2026-09-02"
+  },
+  {
+    "vacancy_id": 1390,
+    "employer_id": 6,
+    "title": "Руководитель склада",
+    "category": "Логистика",
+    "region": "Москва",
+    "salary": {
+      "min": 60000,
+      "max": 100000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-02-14",
+    "closed_at": "2026-02-28"
+  },
+  {
+    "vacancy_id": 1391,
+    "employer_id": 11,
+    "title": "Руководитель отдела продаж",
+    "category": "Продажи",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 70000,
+      "max": 100000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-05-15",
+    "closed_at": "2026-06-12"
+  },
+  {
+    "vacancy_id": 1392,
+    "employer_id": 15,
+    "title": "DevOps-инженер",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 195000,
+      "max": 295000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-05-06",
+    "closed_at": "2026-06-15"
+  },
+  {
+    "vacancy_id": 1393,
+    "employer_id": 38,
+    "title": "Android-разработчик",
+    "category": "Разработка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 205000,
+      "max": 320000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "open",
+    "published_at": "2026-08-03",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1394,
+    "employer_id": 44,
+    "title": "Backend-разработчик (Python)",
+    "category": "Разработка",
+    "region": "Нижний Новгород",
+    "salary": {
+      "min": 125000,
+      "max": 210000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "archived",
+    "published_at": "2026-03-08",
+    "closed_at": "2026-04-17"
+  },
+  {
+    "vacancy_id": 1395,
+    "employer_id": 30,
+    "title": "Оператор call-центра (продажи)",
+    "category": "Продажи",
+    "region": "Москва",
+    "salary": {
+      "min": 80000,
+      "max": 105000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-08-06",
+    "closed_at": "2026-10-04"
+  },
+  {
+    "vacancy_id": 1396,
+    "employer_id": 8,
+    "title": "Специалист технической поддержки",
+    "category": "Поддержка",
+    "region": "Москва",
+    "salary": {
+      "min": 85000,
+      "max": 130000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-05-25",
+    "closed_at": "2026-06-18"
+  },
+  {
+    "vacancy_id": 1397,
+    "employer_id": 12,
+    "title": "Инженер по тестированию",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 185000,
+      "max": 265000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-07-05",
+    "closed_at": "2026-08-18"
+  },
+  {
+    "vacancy_id": 1398,
+    "employer_id": 12,
+    "title": "Логист",
+    "category": "Логистика",
+    "region": "Москва",
+    "salary": {
+      "min": -65000,
+      "max": 95000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-02-05",
+    "closed_at": "2026-02-22"
+  },
+  {
+    "vacancy_id": 1399,
+    "employer_id": 32,
+    "title": "HR Business Partner",
+    "category": "HR",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 70000,
+      "max": 110000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-01-22",
+    "closed_at": "2026-03-05"
+  },
+  {
+    "vacancy_id": 1400,
+    "employer_id": 15,
+    "title": "Маркетолог",
+    "category": "Маркетинг",
+    "region": "Казань",
+    "salary": {
+      "min": 105000,
+      "max": 145000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-04-11",
+    "closed_at": "2026-05-11"
+  },
+  {
+    "vacancy_id": 1401,
+    "employer_id": 50,
+    "title": "Рекрутер",
+    "category": "HR",
+    "region": "Москва",
+    "salary": {
+      "min": 110000,
+      "max": 155000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-03-12",
+    "closed_at": "2026-04-05"
+  },
+  {
+    "vacancy_id": 1402,
+    "employer_id": 18,
+    "title": "Специалист технической поддержки",
+    "category": "Поддержка",
+    "region": "Самара",
+    "salary": {
+      "min": 45000,
+      "max": 75000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-06-23",
+    "closed_at": "2026-07-14"
+  },
+  {
+    "vacancy_id": 1403,
+    "employer_id": 21,
+    "title": "Торговый представитель",
+    "category": "Продажи",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 120000,
+      "max": 150000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-04-23",
+    "closed_at": "2026-05-18"
+  },
+  {
+    "vacancy_id": 1404,
+    "employer_id": 48,
+    "title": "Кладовщик",
+    "category": "Логистика",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 65000,
+      "max": 95000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "open",
+    "published_at": "2026-09-25",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1405,
+    "employer_id": 29,
+    "title": "Performance-маркетолог",
+    "category": "Маркетинг",
+    "region": "Самара",
+    "salary": {
+      "min": 100000,
+      "max": 145000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-08-01",
+    "closed_at": "2026-09-11"
+  },
+  {
+    "vacancy_id": 1406,
+    "employer_id": 51,
+    "title": "HR-менеджер",
+    "category": "HR",
+    "region": "Москва",
+    "salary": {
+      "min": 105000,
+      "max": 175000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-02-14",
+    "closed_at": "2026-03-16"
+  },
+  {
+    "vacancy_id": 1407,
+    "employer_id": 45,
+    "title": "Бренд-менеджер",
+    "category": "Маркетинг",
+    "region": "Самара",
+    "salary": {
+      "min": 135000,
+      "max": 170000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-09-22",
+    "closed_at": "2026-10-18"
+  },
+  {
+    "vacancy_id": 1408,
+    "employer_id": 16,
+    "title": "Торговый представитель",
+    "category": "Продажи",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 115000,
+      "max": 165000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-06-22",
+    "closed_at": "2026-07-29"
+  },
+  {
+    "vacancy_id": 1409,
+    "employer_id": 2,
+    "title": "Инженер данных",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 185000,
+      "max": 285000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "archived",
+    "published_at": "2026-01-12",
+    "closed_at": "2026-03-25"
+  },
+  {
+    "vacancy_id": 1410,
+    "employer_id": 12,
+    "title": "Инженер данных",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 210000,
+      "max": 305000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-05-24",
+    "closed_at": "2026-08-10"
+  },
+  {
+    "vacancy_id": 1411,
+    "employer_id": 49,
+    "title": "Java-разработчик",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 180000,
+      "max": 290000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "open",
+    "published_at": "2031-07-18",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1412,
+    "employer_id": 56,
+    "title": "Специалист поддержки L2",
+    "category": "Поддержка",
+    "region": "Казань",
+    "salary": {
+      "min": 90000,
+      "max": 115000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-06-11",
+    "closed_at": "2026-07-15"
+  },
+  {
+    "vacancy_id": 1413,
+    "employer_id": 8,
+    "title": "Android-разработчик",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 185000,
+      "max": 280000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-02-09",
+    "closed_at": "2026-03-29"
+  },
+  {
+    "vacancy_id": 1414,
+    "employer_id": 49,
+    "title": "IT-рекрутер",
+    "category": "HR",
+    "region": "Москва",
+    "salary": {
+      "min": 115000,
+      "max": 175000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-01-08",
+    "closed_at": "2026-01-28"
+  },
+  {
+    "vacancy_id": 1415,
+    "employer_id": 37,
+    "title": "Инженер по тестированию",
+    "category": "Разработка",
+    "region": "Самара",
+    "salary": {
+      "min": 170000,
+      "max": 255000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "open",
+    "published_at": "2026-08-03",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1416,
+    "employer_id": 59,
+    "title": "Менеджер по продажам B2B",
+    "category": "Продажи",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 120000,
+      "max": 165000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-05-15",
+    "closed_at": "2026-05-29"
+  },
+  {
+    "vacancy_id": 1417,
+    "employer_id": 43,
+    "title": "Специалист технической поддержки",
+    "category": "Поддержка",
+    "region": "Москва",
+    "salary": {
+      "min": 85000,
+      "max": 130000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-05-02",
+    "closed_at": "2026-06-01"
+  },
+  {
+    "vacancy_id": 1418,
+    "employer_id": 37,
+    "title": "Руководитель отдела продаж",
+    "category": "Продажи",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 60000,
+      "max": 85000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "open",
+    "published_at": "2036-04-02",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1419,
+    "employer_id": 11,
+    "title": "Менеджер по ВЭД",
+    "category": "Логистика",
+    "region": "Москва",
+    "salary": {
+      "min": 85000,
+      "max": 125000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "open",
+    "published_at": "2026-05-23",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1420,
+    "employer_id": 53,
+    "title": "Специалист контакт-центра",
+    "category": "Поддержка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 70000,
+      "max": 100000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "archived",
+    "published_at": "2026-09-15",
+    "closed_at": "2026-09-29"
+  },
+  {
+    "vacancy_id": 1421,
+    "employer_id": 58,
+    "title": "Старший специалист поддержки",
+    "category": "Поддержка",
+    "region": "Москва",
+    "salary": {
+      "min": 75000,
+      "max": 100000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-03-14",
+    "closed_at": "2026-04-27"
+  },
+  {
+    "vacancy_id": 1422,
+    "employer_id": 4,
+    "title": "Инженер данных",
+    "category": "Разработка",
+    "region": "Самара",
+    "salary": {
+      "min": 160000,
+      "max": 220000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "open",
+    "published_at": "2026-08-17",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1423,
+    "employer_id": 41,
+    "title": "DevOps-инженер",
+    "category": "Разработка",
+    "region": "Самара",
+    "salary": {
+      "min": 125000,
+      "max": 165000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-03-18",
+    "closed_at": "2026-05-05"
+  },
+  {
+    "vacancy_id": 1424,
+    "employer_id": 21,
+    "title": "HR Business Partner",
+    "category": "HR",
+    "region": "Москва",
+    "salary": {
+      "min": 120000,
+      "max": 175000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "open",
+    "published_at": "2026-09-22",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1425,
+    "employer_id": 42,
+    "title": "Android-разработчик",
+    "category": "Разработка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 150000,
+      "max": 195000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "open",
+    "published_at": "2026-10-04",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1426,
+    "employer_id": 31,
+    "title": "Java-разработчик",
+    "category": "Разработка",
+    "region": "Краснодар",
+    "salary": {
+      "min": 135000,
+      "max": 205000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "open",
+    "published_at": "2026-09-29",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1427,
+    "employer_id": 44,
+    "title": "Менеджер по продажам B2B",
+    "category": "Продажи",
+    "region": "Москва",
+    "salary": {
+      "min": 80000,
+      "max": 110000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "open",
+    "published_at": "2036-07-15",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1428,
+    "employer_id": 1,
+    "title": "Маркетолог",
+    "category": "Маркетинг",
+    "region": "Москва",
+    "salary": {
+      "min": 70000,
+      "max": 110000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-03-15",
+    "closed_at": "2026-04-03"
+  },
+  {
+    "vacancy_id": 1429,
+    "employer_id": 10,
+    "title": "Мастер участка",
+    "category": "Производство",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 70000,
+      "max": 95000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-05-17",
+    "closed_at": "2026-06-24"
+  },
+  {
+    "vacancy_id": 1430,
+    "employer_id": 29,
+    "title": "Диспетчер транспортного отдела",
+    "category": "Логистика",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 105000,
+      "max": 145000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-07-12",
+    "closed_at": "2026-07-20"
+  },
+  {
+    "vacancy_id": 1431,
+    "employer_id": 28,
+    "title": "Оператор чата поддержки",
+    "category": "Поддержка",
+    "region": "Казань",
+    "salary": {
+      "min": 80000,
+      "max": 125000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-08-14",
+    "closed_at": "2026-10-03"
+  },
+  {
+    "vacancy_id": 1432,
+    "employer_id": 18,
+    "title": "Специалист по кадровому делопроизводству",
+    "category": "HR",
+    "region": "Краснодар",
+    "salary": {
+      "min": 100000,
+      "max": 130000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-08-20",
+    "closed_at": "2026-09-15"
+  },
+  {
+    "vacancy_id": 1433,
+    "employer_id": 30,
+    "title": "Оператор call-центра (продажи)",
+    "category": "Продажи",
+    "region": "Екатеринбург",
+    "salary": {
+      "min": 95000,
+      "max": 130000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-02-07",
+    "closed_at": "2026-02-20"
+  },
+  {
+    "vacancy_id": 1434,
+    "employer_id": 9,
+    "title": "Начальник смены",
+    "category": "Производство",
+    "region": "Самара",
+    "salary": {
+      "min": 65000,
+      "max": 95000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-04-05",
+    "closed_at": "2026-04-28"
+  },
+  {
+    "vacancy_id": 1435,
+    "employer_id": 60,
+    "title": "Слесарь-сборщик",
+    "category": "Производство",
+    "region": "Нижний Новгород",
+    "salary": {
+      "min": 80000,
+      "max": 105000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-06-26",
+    "closed_at": "2026-08-05"
+  },
+  {
+    "vacancy_id": 1436,
+    "employer_id": 49,
+    "title": "1С-разработчик",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 170000,
+      "max": 285000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "open",
+    "published_at": "2026-09-21",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1437,
+    "employer_id": 28,
+    "title": "Мастер участка",
+    "category": "Производство",
+    "region": "Казань",
+    "salary": {
+      "min": 65000,
+      "max": 90000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-03-30",
+    "closed_at": "2026-05-15"
+  },
+  {
+    "vacancy_id": 1438,
+    "employer_id": 10,
+    "title": "Специалист по закупкам",
+    "category": "Логистика",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 50000,
+      "max": 85000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-05-29",
+    "closed_at": "2026-06-11"
+  },
+  {
+    "vacancy_id": 1439,
+    "employer_id": 48,
+    "title": "Менеджер по ВЭД",
+    "category": "Логистика",
+    "region": "Самара",
+    "salary": {
+      "min": 70000,
+      "max": 110000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-04-27",
+    "closed_at": "2026-05-27"
+  },
+  {
+    "vacancy_id": 1440,
+    "employer_id": 21,
+    "title": "Email-маркетолог",
+    "category": "Маркетинг",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 120000,
+      "max": 180000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-03-09",
+    "closed_at": "2026-04-06"
+  },
+  {
+    "vacancy_id": 1441,
+    "employer_id": 9,
+    "title": "Начальник смены",
+    "category": "Производство",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 55000,
+      "max": 85000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-03-19",
+    "closed_at": "2026-04-18"
+  },
+  {
+    "vacancy_id": 1442,
+    "employer_id": 7,
+    "title": "Инженер-технолог",
+    "category": "Производство",
+    "region": "Москва",
+    "salary": {
+      "min": 115000,
+      "max": 165000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "open",
+    "published_at": "2026-10-07",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1443,
+    "employer_id": 16,
+    "title": "Кладовщик",
+    "category": "Логистика",
+    "region": "Москва",
+    "salary": {
+      "min": 85000,
+      "max": 120000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-09-27",
+    "closed_at": "2026-10-15"
+  },
+  {
+    "vacancy_id": 1444,
+    "employer_id": 50,
+    "title": "Логист",
+    "category": "Логистика",
+    "region": "Москва",
+    "salary": {
+      "min": 100000,
+      "max": 140000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-06-07",
+    "closed_at": "2026-06-27"
+  },
+  {
+    "vacancy_id": 1445,
+    "employer_id": 40,
+    "title": "Контент-менеджер",
+    "category": "Маркетинг",
+    "region": "Екатеринбург",
+    "salary": {
+      "min": 100000,
+      "max": 125000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-09-12",
+    "closed_at": "2026-10-12"
+  },
+  {
+    "vacancy_id": 1446,
+    "employer_id": 49,
+    "title": "Менеджер по продажам B2B",
+    "category": "Продажи",
+    "region": "Москва",
+    "salary": {
+      "min": 105000,
+      "max": 175000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-03-17",
+    "closed_at": "2026-05-18"
+  },
+  {
+    "vacancy_id": 1447,
+    "employer_id": 31,
+    "title": "DevOps-инженер",
+    "category": "Разработка",
+    "region": "Краснодар",
+    "salary": {
+      "min": 165000,
+      "max": 220000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-04-05",
+    "closed_at": "2026-04-22"
+  },
+  {
+    "vacancy_id": 1448,
+    "employer_id": 48,
+    "title": "1С-разработчик",
+    "category": "Разработка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 135000,
+      "max": 180000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-02-03",
+    "closed_at": "2026-04-04"
+  },
+  {
+    "vacancy_id": 1449,
+    "employer_id": 3,
+    "title": "Бренд-менеджер",
+    "category": "Маркетинг",
+    "region": "Екатеринбург",
+    "salary": {
+      "min": 140000,
+      "max": 235000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "archived",
+    "published_at": "2026-02-15",
+    "closed_at": "2026-03-16"
+  },
+  {
+    "vacancy_id": 1450,
+    "employer_id": 25,
+    "title": "Руководитель отдела продаж",
+    "category": "Продажи",
+    "region": "Самара",
+    "salary": {
+      "min": 80000,
+      "max": 120000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "open",
+    "published_at": "2026-02-07",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1451,
+    "employer_id": 48,
+    "title": "Backend-разработчик (Python)",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 205000,
+      "max": 280000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "archived",
+    "published_at": "2026-07-20",
+    "closed_at": "2026-09-12"
+  },
+  {
+    "vacancy_id": 1452,
+    "employer_id": 1,
+    "title": "HR-менеджер",
+    "category": "HR",
+    "region": "Москва",
+    "salary": {
+      "min": 60000,
+      "max": 80000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-01-07",
+    "closed_at": "2026-02-12"
+  },
+  {
+    "vacancy_id": 1453,
+    "employer_id": 60,
+    "title": "Backend-разработчик (Python)",
+    "category": "Разработка",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 140000,
+      "max": 225000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-01-13",
+    "closed_at": "2026-03-17"
+  },
+  {
+    "vacancy_id": 1454,
+    "employer_id": 53,
+    "title": "Торговый представитель",
+    "category": "Продажи",
+    "region": "Краснодар",
+    "salary": {
+      "min": 90000,
+      "max": 150000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "open",
+    "published_at": "2026-01-11",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1455,
+    "employer_id": 22,
+    "title": "Кладовщик",
+    "category": "Логистика",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 105000,
+      "max": 145000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-08-12",
+    "closed_at": "2026-09-06"
+  },
+  {
+    "vacancy_id": 1456,
+    "employer_id": 60,
+    "title": "Android-разработчик",
+    "category": "Разработка",
+    "region": "Нижний Новгород",
+    "salary": {
+      "min": 220000,
+      "max": 305000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "open",
+    "published_at": "2026-01-11",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1457,
+    "employer_id": 39,
+    "title": "Руководитель отдела маркетинга",
+    "category": "Маркетинг",
+    "region": "Москва",
+    "salary": {
+      "min": 150000,
+      "max": 190000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-03-28",
+    "closed_at": "2026-04-08"
+  },
+  {
+    "vacancy_id": 1458,
+    "employer_id": 19,
+    "title": "Инженер по качеству",
+    "category": "Производство",
+    "region": "Москва",
+    "salary": {
+      "min": 70000,
+      "max": 115000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-03-16",
+    "closed_at": "2026-05-06"
+  },
+  {
+    "vacancy_id": 1459,
+    "employer_id": 11,
+    "title": "Java-разработчик",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 185000,
+      "max": 240000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "open",
+    "published_at": "2026-07-26",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1460,
+    "employer_id": 39,
+    "title": "Менеджер по продажам",
+    "category": "Продажи",
+    "region": "Екатеринбург",
+    "salary": {
+      "min": 95000,
+      "max": 160000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "archived",
+    "published_at": "2026-07-06",
+    "closed_at": "2026-08-07"
+  },
+  {
+    "vacancy_id": 1461,
+    "employer_id": 44,
+    "title": "Кладовщик",
+    "category": "Логистика",
+    "region": "Краснодар",
+    "salary": {
+      "min": 105000,
+      "max": 135000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-02-02",
+    "closed_at": "2026-02-13"
+  },
+  {
+    "vacancy_id": 1462,
+    "employer_id": 57,
+    "title": "Менеджер по продажам",
+    "category": "Продажи",
+    "region": "Нижний Новгород",
+    "salary": {
+      "min": 130000,
+      "max": 170000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-07-28",
+    "closed_at": "2026-08-14"
+  },
+  {
+    "vacancy_id": 1463,
+    "employer_id": 9,
+    "title": "Начальник смены",
+    "category": "Производство",
+    "region": "Москва",
+    "salary": {
+      "min": 90000,
+      "max": 115000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-07-11",
+    "closed_at": "2026-08-14"
+  },
+  {
+    "vacancy_id": 1464,
+    "employer_id": 60,
+    "title": "Frontend-разработчик",
+    "category": "Разработка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 125000,
+      "max": 180000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-08-11",
+    "closed_at": "2026-10-17"
+  },
+  {
+    "vacancy_id": 1465,
+    "employer_id": 54,
+    "title": "Менеджер по продажам B2B",
+    "category": "Продажи",
+    "region": "Москва",
+    "salary": {
+      "min": 100000,
+      "max": 130000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-04-21",
+    "closed_at": "2026-05-20"
+  },
+  {
+    "vacancy_id": 1466,
+    "employer_id": 24,
+    "title": "1С-разработчик",
+    "category": "Разработка",
+    "region": "Краснодар",
+    "salary": {
+      "min": 180000,
+      "max": 250000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-04-13",
+    "closed_at": "2026-06-18"
+  },
+  {
+    "vacancy_id": 1467,
+    "employer_id": 37,
+    "title": "Специалист по кадровому делопроизводству",
+    "category": "HR",
+    "region": "Москва",
+    "salary": {
+      "min": 85000,
+      "max": 110000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "open",
+    "published_at": "2026-10-01",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1468,
+    "employer_id": 32,
+    "title": "Руководитель отдела подбора",
+    "category": "HR",
+    "region": "Екатеринбург",
+    "salary": {
+      "min": 80000,
+      "max": 110000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-03-12",
+    "closed_at": "2026-03-29"
+  },
+  {
+    "vacancy_id": 1469,
+    "employer_id": 33,
+    "title": "Менеджер по работе с ключевыми клиентами",
+    "category": "Продажи",
+    "region": "Нижний Новгород",
+    "salary": {
+      "min": 100000,
+      "max": 155000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-03-03",
+    "closed_at": "2026-04-10"
+  },
+  {
+    "vacancy_id": 1470,
+    "employer_id": 19,
+    "title": "Специалист по кадровому делопроизводству",
+    "category": "HR",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 90000,
+      "max": 150000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-07-09",
+    "closed_at": "2026-07-25"
+  },
+  {
+    "vacancy_id": 1471,
+    "employer_id": 52,
+    "title": "Team Lead разработки",
+    "category": "Разработка",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 200000,
+      "max": 325000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "open",
+    "published_at": "2026-06-08",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1472,
+    "employer_id": 27,
+    "title": "Backend-разработчик (Python)",
+    "category": "Разработка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 135000,
+      "max": 190000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "archived",
+    "published_at": "2026-02-02",
+    "closed_at": "2026-03-12"
+  },
+  {
+    "vacancy_id": 1473,
+    "employer_id": 47,
+    "title": "Java-разработчик",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 170000,
+      "max": 220000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-08-05",
+    "closed_at": "2026-08-27"
+  },
+  {
+    "vacancy_id": 1474,
+    "employer_id": 16,
+    "title": "Team Lead разработки",
+    "category": "Разработка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 150000,
+      "max": 225000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-01-29",
+    "closed_at": "2026-03-30"
+  },
+  {
+    "vacancy_id": 1475,
+    "employer_id": 30,
+    "title": "Торговый представитель",
+    "category": "Продажи",
+    "region": "Москва",
+    "salary": {
+      "min": 125000,
+      "max": 160000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "open",
+    "published_at": "2026-09-26",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1476,
+    "employer_id": 55,
+    "title": "Оператор станков с ЧПУ",
+    "category": "Производство",
+    "region": "Новосибирск",
+    "salary": {
+      "min": 85000,
+      "max": 120000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-03-05",
+    "closed_at": "2026-04-11"
+  },
+  {
+    "vacancy_id": 1477,
+    "employer_id": 26,
+    "title": "Маркетолог",
+    "category": "Маркетинг",
+    "region": "Казань",
+    "salary": {
+      "min": 70000,
+      "max": 110000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-01-26",
+    "closed_at": "2026-02-14"
+  },
+  {
+    "vacancy_id": 1478,
+    "employer_id": 39,
+    "title": "Java-разработчик",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 170000,
+      "max": 230000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-03-15",
+    "closed_at": "2026-05-19"
+  },
+  {
+    "vacancy_id": 1479,
+    "employer_id": 26,
+    "title": "Начальник смены",
+    "category": "Производство",
+    "region": "Казань",
+    "salary": {
+      "min": 60000,
+      "max": 100000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "archived",
+    "published_at": "2026-03-10",
+    "closed_at": "2026-03-30"
+  },
+  {
+    "vacancy_id": 1480,
+    "employer_id": 42,
+    "title": "HR Business Partner",
+    "category": "HR",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 70000,
+      "max": 100000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-05-02",
+    "closed_at": "2026-06-10"
+  },
+  {
+    "vacancy_id": 1481,
+    "employer_id": 16,
+    "title": "Инженер данных",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 130000,
+      "max": 205000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-01-01",
+    "closed_at": "2026-01-20"
+  },
+  {
+    "vacancy_id": 1482,
+    "employer_id": 20,
+    "title": "DevOps-инженер",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 125000,
+      "max": 190000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-03-18",
+    "closed_at": "2026-05-12"
+  },
+  {
+    "vacancy_id": 1483,
+    "employer_id": 25,
+    "title": "Team Lead разработки",
+    "category": "Разработка",
+    "region": "Самара",
+    "salary": {
+      "min": 215000,
+      "max": 300000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "archived",
+    "published_at": "2026-02-05",
+    "closed_at": "2026-03-16"
+  },
+  {
+    "vacancy_id": 1484,
+    "employer_id": 14,
+    "title": "Руководитель отдела маркетинга",
+    "category": "Маркетинг",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 130000,
+      "max": 205000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-01-18",
+    "closed_at": "2026-03-13"
+  },
+  {
+    "vacancy_id": 1485,
+    "employer_id": 24,
+    "title": "Frontend-разработчик",
+    "category": "Разработка",
+    "region": "Краснодар",
+    "salary": {
+      "min": 160000,
+      "max": 200000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-06-10",
+    "closed_at": "2026-07-07"
+  },
+  {
+    "vacancy_id": 1486,
+    "employer_id": 31,
+    "title": "Team Lead разработки",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 125000,
+      "max": 205000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-05-19",
+    "closed_at": "2026-06-24"
+  },
+  {
+    "vacancy_id": 1487,
+    "employer_id": 60,
+    "title": "Менеджер по продажам B2B",
+    "category": "Продажи",
+    "region": "Нижний Новгород",
+    "salary": {
+      "min": 125000,
+      "max": 205000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-01-08",
+    "closed_at": "2026-02-12"
+  },
+  {
+    "vacancy_id": 1488,
+    "employer_id": 51,
+    "title": "Специалист по закупкам",
+    "category": "Логистика",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 105000,
+      "max": 145000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-07-30",
+    "closed_at": "2026-08-25"
+  },
+  {
+    "vacancy_id": 1489,
+    "employer_id": 34,
+    "title": "DevOps-инженер",
+    "category": "Разработка",
+    "region": "Самара",
+    "salary": {
+      "min": 190000,
+      "max": 285000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "open",
+    "published_at": "2026-09-06",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1490,
+    "employer_id": 5,
+    "title": "Координатор доставки",
+    "category": "Логистика",
+    "region": "Москва",
+    "salary": {
+      "min": 105000,
+      "max": 155000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-01-18",
+    "closed_at": "2026-02-11"
+  },
+  {
+    "vacancy_id": 1491,
+    "employer_id": 43,
+    "title": "Специалист поддержки L2",
+    "category": "Поддержка",
+    "region": "Москва",
+    "salary": {
+      "min": 80000,
+      "max": 130000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "archived",
+    "published_at": "2026-08-12",
+    "closed_at": "2026-08-27"
+  },
+  {
+    "vacancy_id": 1492,
+    "employer_id": 7,
+    "title": "Аналитик данных",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 175000,
+      "max": 275000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "open",
+    "published_at": "2026-10-01",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1493,
+    "employer_id": 45,
+    "title": "DevOps-инженер",
+    "category": "Разработка",
+    "region": "Самара",
+    "salary": {
+      "min": 190000,
+      "max": 275000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-03-25",
+    "closed_at": "2026-04-26"
+  },
+  {
+    "vacancy_id": 1494,
+    "employer_id": 53,
+    "title": "Менеджер по работе с ключевыми клиентами",
+    "category": "Продажи",
+    "region": "Екатеринбург",
+    "salary": {
+      "min": 85000,
+      "max": 135000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-09-16",
+    "closed_at": "2026-10-15"
+  },
+  {
+    "vacancy_id": 1495,
+    "employer_id": 29,
+    "title": "Frontend-разработчик",
+    "category": "Разработка",
+    "region": "Санкт-Петербург",
+    "salary": {
+      "min": 175000,
+      "max": 255000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "open",
+    "published_at": "2026-06-18",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1496,
+    "employer_id": 47,
+    "title": "Инженер данных",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 185000,
+      "max": 265000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "open",
+    "published_at": "2026-08-28",
+    "closed_at": null
+  },
+  {
+    "vacancy_id": 1497,
+    "employer_id": 26,
+    "title": "Слесарь-сборщик",
+    "category": "Производство",
+    "region": "Казань",
+    "salary": {
+      "min": 100000,
+      "max": 150000,
+      "currency": "RUB"
+    },
+    "work_format": "remote",
+    "status": "closed",
+    "published_at": "2026-08-16",
+    "closed_at": "2026-09-29"
+  },
+  {
+    "vacancy_id": 1498,
+    "employer_id": 55,
+    "title": "Инженер-технолог",
+    "category": "Производство",
+    "region": "Краснодар",
+    "salary": {
+      "min": 65000,
+      "max": 95000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "closed",
+    "published_at": "2026-03-03",
+    "closed_at": "2026-03-19"
+  },
+  {
+    "vacancy_id": 1499,
+    "employer_id": 7,
+    "title": "Инженер данных",
+    "category": "Разработка",
+    "region": "Москва",
+    "salary": {
+      "min": 155000,
+      "max": 215000,
+      "currency": "RUB"
+    },
+    "work_format": "hybrid",
+    "status": "closed",
+    "published_at": "2026-08-19",
+    "closed_at": "2026-10-15"
+  },
+  {
+    "vacancy_id": 1500,
+    "employer_id": 49,
+    "title": "Менеджер по продажам",
+    "category": "Продажи",
+    "region": "Краснодар",
+    "salary": {
+      "min": 85000,
+      "max": 145000,
+      "currency": "RUB"
+    },
+    "work_format": "office",
+    "status": "open",
+    "published_at": "2026-03-30",
+    "closed_at": null
+  }
+]
